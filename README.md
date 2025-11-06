@@ -1,4 +1,6 @@
-Real time high-performance dashboard.
+Real time high-performance dashboard
+
+
 You are a visitor to the High-Performance Real-Time Dashboard! It is a dashboard built to production-grade and has been designed using Next.js 14 App Router and can handle over 10,000 data points in marvelous 60 FPS on a custom Canvas render. The key features and the characteristics of the dashboard include the following.
 
 1. Features
